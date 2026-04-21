@@ -1,0 +1,7 @@
+node_modules
+dist
+server/zellyn.db
+server/uploads
+.env
+*.db-journal
+*.db-wal
